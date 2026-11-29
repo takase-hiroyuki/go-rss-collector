@@ -1206,3 +1206,11 @@
 * [iPhoneやアンドロイドは脆弱…！「最強のOS」の名前](https://gendai.media/articles/-/173207)
 * [なぜ、Rustは未来永劫普及しないと言えるのか？](https://zenn.dev/pdfractal/articles/b554fa07e969cc)
 * [なぜ、RustがAI時代に覇権言語になる可能性が割と高いのか？](https://zenn.dev/pdfractal/articles/b8f699c229d42a)
+
+## 取得日時: 11月30日 1時8分
+
+* [ソフトウェアファクトリーと信頼 - every Tech Blog](https://tech.every.tv/entry/2026/11/28/090000)
+* [一億総“標的”時代　Googleアカウントを「高度な保護」で死守する](https://www.watch.impress.co.jp/docs/topic/2158618.html)
+* [光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」](https://posfie.com/@kalofollow/p/A3KLKTQ)
+* [ソフトウェアファクトリーを構築する Mastra Factory を試してみた](https://azukiazusa.dev/blog/mastra-factory-software-factory/)
+* [米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び - 日本経済新聞](https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/)
