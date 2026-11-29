@@ -1198,3 +1198,11 @@
 * [パスキーは最強で美しいよ、正しく実装すればね](https://zenn.dev/kantacky/articles/b5a03eab70c7b1)
 * [古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる](https://zenn.dev/miraizuk/articles/ae8db2bc3ff561)
 * [データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論](https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu)
+
+## 取得日時: 11月29日 9時22分
+
+* [ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/11/28/5843.html)
+* [価格.comのAI駆動による全面刷新の現在地と振り返り](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41)
+* [iPhoneやアンドロイドは脆弱…！「最強のOS」の名前](https://gendai.media/articles/-/173207)
+* [なぜ、Rustは未来永劫普及しないと言えるのか？](https://zenn.dev/pdfractal/articles/b554fa07e969cc)
+* [なぜ、RustがAI時代に覇権言語になる可能性が割と高いのか？](https://zenn.dev/pdfractal/articles/b8f699c229d42a)
