@@ -1214,3 +1214,11 @@
 * [光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」](https://posfie.com/@kalofollow/p/A3KLKTQ)
 * [ソフトウェアファクトリーを構築する Mastra Factory を試してみた](https://azukiazusa.dev/blog/mastra-factory-software-factory/)
 * [米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び - 日本経済新聞](https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/)
+
+## 取得日時: 11月30日 10時13分
+
+* [一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ](https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero)
+* [カンファレンスに出てみたい気持ちも失せてきた｜syakushinineko](https://sizu.me/syakushinineko/posts/mrh17o7z82bd)
+* [ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita](https://qiita.com/k2_naka/items/7ae283ff0157c35aee60)
+* [1枚も自分で書かずAIで提案書を作る方法｜田中 亨](https://note.com/leal_impala1812/n/nacc7c05362a2)
+* [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ - Qiita](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)
