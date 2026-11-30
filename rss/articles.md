@@ -1222,3 +1222,11 @@
 * [ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita](https://qiita.com/k2_naka/items/7ae283ff0157c35aee60)
 * [1枚も自分で書かずAIで提案書を作る方法｜田中 亨](https://note.com/leal_impala1812/n/nacc7c05362a2)
 * [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ - Qiita](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)
+
+## 取得日時: 12月1日 5時6分
+
+* [ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く](https://forest.watch.impress.co.jp/docs/news/2160294.html)
+* [[藤岡雅宣の「モバイル技術百景」] 5Gスマホでも電話は4G？　VoLTEからVoNRへの進化](https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html)
+* [JR6社、長距離の磁気切符を2031年春廃止 「QRきっぷ」へ移行](https://www.watch.impress.co.jp/docs/news/2160492.html)
+* [第14回 日経「星新一賞」公式ウェブサイト](https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130)
+* [t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会 - SmartHR Tech Blog](https://tech.smarthr.jp/entry/2026/11/30/132234)
