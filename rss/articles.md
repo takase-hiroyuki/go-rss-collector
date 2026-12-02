@@ -1230,3 +1230,11 @@
 * [JR6社、長距離の磁気切符を2031年春廃止 「QRきっぷ」へ移行](https://www.watch.impress.co.jp/docs/news/2160492.html)
 * [第14回 日経「星新一賞」公式ウェブサイト](https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130)
 * [t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会 - SmartHR Tech Blog](https://tech.smarthr.jp/entry/2026/11/30/132234)
+
+## 取得日時: 12月2日 13時14分
+
+* [【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ](https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html)
+* [セキュリティ研修【MIXI 26新卒技術研修】](https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security?slide=27)
+* [大昔にWindowsのプログラムを作ろうとして絶望したとき - 覚書](https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239)
+* [Meltype](https://meltype.moe/)
+* [【ブクマ推奨】 AI時代対応版 「売上の地図」と「想起の地図」アップデート詳細解説｜池田紀行@トライバル代表](https://note.com/ikedanoriyuki/n/na840be877324)
