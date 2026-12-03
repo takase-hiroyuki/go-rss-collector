@@ -1238,3 +1238,11 @@
 * [大昔にWindowsのプログラムを作ろうとして絶望したとき - 覚書](https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239)
 * [Meltype](https://meltype.moe/)
 * [【ブクマ推奨】 AI時代対応版 「売上の地図」と「想起の地図」アップデート詳細解説｜池田紀行@トライバル代表](https://note.com/ikedanoriyuki/n/na840be877324)
+
+## 取得日時: 12月3日 17時52分
+
+* [AIに組版を手伝ってもらったら、本の作り方そのものが変わりそうだったはなし｜いぬのせなか座](https://note.com/inunosenakaza/n/nbc5ce7589610)
+* [Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita](https://qiita.com/yuyanz/items/157311f02ee40910fc22)
+* [JR東日本アプリが“全部盛り”をやめた理由──機能の大幅削減を支えた内製チームとLean XP - Agile Journey](https://agilejourney.uzabase.com/entry/2026/12/03/103000)
+* [AI駆動開発で、ベロシティは1年かけて2倍、そこから1か月で5倍に —— 開発プロセスの自動化と、要件定義工程への越境 - SmartHR Tech Blog](https://tech.smarthr.jp/entry/2026/12/02/170145)
+* [なぜヒューマノイドブームは収束に向かうのか。ロボット研究者に聞く、頭で考えて動く機械の限界 - レバテックLAB](https://levtech.jp/media/detail_982/)
