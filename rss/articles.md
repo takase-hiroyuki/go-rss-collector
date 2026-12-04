@@ -1246,3 +1246,11 @@
 * [JR東日本アプリが“全部盛り”をやめた理由──機能の大幅削減を支えた内製チームとLean XP - Agile Journey](https://agilejourney.uzabase.com/entry/2026/12/03/103000)
 * [AI駆動開発で、ベロシティは1年かけて2倍、そこから1か月で5倍に —— 開発プロセスの自動化と、要件定義工程への越境 - SmartHR Tech Blog](https://tech.smarthr.jp/entry/2026/12/02/170145)
 * [なぜヒューマノイドブームは収束に向かうのか。ロボット研究者に聞く、頭で考えて動く機械の限界 - レバテックLAB](https://levtech.jp/media/detail_982/)
+
+## 取得日時: 12月4日 18時53分
+
+* [世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に](https://togetter.com/li/2778513)
+* [AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方 | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/04/5897.html)
+* [AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG](https://tech.speee.jp/entry/ai-speed-failures-engineer-value)
+* [お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券](https://www.rakuten-sec.co.jp/web/info/info20261204-02.html)
+* [新しい炊飯器を買ったら子どもが “捨てられるのがかわいそう” と古い炊飯器の前で泣いているので魂抜きの儀式を行った話](https://togetter.com/li/2778552)
