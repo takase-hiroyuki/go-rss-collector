@@ -1262,3 +1262,11 @@
 * [病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル](https://togetter.com/li/2778803)
 * [月刊住職、今月号も煩悩まみれで良い「寺への相談が減ったのはAIのせい」「法事はスライドショーで大成功！」面白すぎる見出しが話題に…「本当の仏教」もいい味出している](https://togetter.com/li/2778527)
 * [レベル4自動運転、事故に至らない「ヒヤリハット」も報告義務化へ　国交省が指針](https://japan.cnet.com/article/35255842/)
+
+## 取得日時: 12月6日 1時15分
+
+* [5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起](https://news.tv-asahi.co.jp/news_politics/articles/900205974.html)
+* [秋田の実家は売れなかった。最後は250万円払って引き取ってもらった - どかれふのExcel画廊](https://www.dokarefu.com/entry/jikkajimai_shobun)
+* [伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416](https://note.com/110416/n/n4bd75dd7586b)
+* [「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG](https://tech.speee.jp/entry/collaborative-requirements-definition)
+* [M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか 〜25拠点・500人規模のレガシー企業を安くモダンに変革する設計図〜 - Qiita](https://qiita.com/naunari/items/654b8456e41fae0727c7)
