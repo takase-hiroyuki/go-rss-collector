@@ -1270,3 +1270,11 @@
 * [伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416](https://note.com/110416/n/n4bd75dd7586b)
 * [「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG](https://tech.speee.jp/entry/collaborative-requirements-definition)
 * [M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか 〜25拠点・500人規模のレガシー企業を安くモダンに変革する設計図〜 - Qiita](https://qiita.com/naunari/items/654b8456e41fae0727c7)
+
+## 取得日時: 12月6日 9時51分
+
+* [駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ](https://alfalfalfa.com/articles/11138062.html)
+* [【速報】ユーチューブ、AI生成楽曲を収益対象外に](https://www.47news.jp/15335759.html)
+* [AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法](https://zenn.dev/gamella/articles/4b5cdb7db100fc)
+* [AIで失敗しがちなHTMLコーディング](https://speakerdeck.com/clockmaker/261205-ai-slop)
+* [AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し](https://www.itmedia.co.jp/news/article/2612/06/2000003749/)
