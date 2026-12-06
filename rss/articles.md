@@ -1278,3 +1278,11 @@
 * [AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法](https://zenn.dev/gamella/articles/4b5cdb7db100fc)
 * [AIで失敗しがちなHTMLコーディング](https://speakerdeck.com/clockmaker/261205-ai-slop)
 * [AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し](https://www.itmedia.co.jp/news/article/2612/06/2000003749/)
+
+## 取得日時: 12月7日 1時16分
+
+* [あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話 - Qiita](https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299)
+* [AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/06/182337)
+* [ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵](https://note.com/seasonedegg/n/n9e159a56c1df)
+* [業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG](https://tech.speee.jp/entry/solve-once-never-again)
+* [Omarchy - DHHによる、美しく、楽しく、エージェントと使うLinux](https://omarchy.jp/)
