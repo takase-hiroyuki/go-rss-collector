@@ -1294,3 +1294,11 @@
 * [SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半](https://www.itmedia.co.jp/news/article/2612/07/2000003751/)
 * [世界中の古書店に殺到する「大量注文」　店主たちが直面する倫理的な問い | 売るべきか拒むべきか](https://courrier.jp/news/archives/467623/)
 * [109シネマズ、パスワード含む会員情報約170万件漏えいか　8、9日も全劇場休館](https://www.itmedia.co.jp/news/article/2612/07/2000003753/)
+
+## 取得日時: 12月8日 5時40分
+
+* [Google、言葉だけでゲームを作れるAI「Pillowfort」公開　日本でも無料](https://japan.cnet.com/article/35255941/)
+* [防犯のプロに「家の中で急に賊と戦わなくてはならなくなった場合、武器は何ですかね？」と聞いたら「しょうゆですね」と言われた…目に入ると相当なダメージになるらしい](https://togetter.com/li/2779909)
+* [本日の一部報道について | 楽天グループ株式会社](https://corp.rakuten.co.jp/news/press/2026/1207_01.html)
+* [富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/)
+* [フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように](https://forest.watch.impress.co.jp/docs/news/insiderpre/2162381.html)
