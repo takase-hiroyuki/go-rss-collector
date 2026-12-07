@@ -1286,3 +1286,11 @@
 * [ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵](https://note.com/seasonedegg/n/n9e159a56c1df)
 * [業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG](https://tech.speee.jp/entry/solve-once-never-again)
 * [Omarchy - DHHによる、美しく、楽しく、エージェントと使うLinux](https://omarchy.jp/)
+
+## 取得日時: 12月7日 10時5分
+
+* [Muse使うなら「スペース」機能を使い倒せ。毎日開きたくなるアプリが簡単に作れた | ギズモード・ジャパン](https://www.gizmodo.jp/article/2612-muse-spaces-guide/)
+* [1kg以上のPCを持ち運ぶのがツラくなった結果、今年が僕のLinuxデスクトップ元年になりました - えいのうにっき](https://blog.a-know.me/entry/2026/11/23/175613)
+* [SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半](https://www.itmedia.co.jp/news/article/2612/07/2000003751/)
+* [世界中の古書店に殺到する「大量注文」　店主たちが直面する倫理的な問い | 売るべきか拒むべきか](https://courrier.jp/news/archives/467623/)
+* [109シネマズ、パスワード含む会員情報約170万件漏えいか　8、9日も全劇場休館](https://www.itmedia.co.jp/news/article/2612/07/2000003753/)
