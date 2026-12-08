@@ -1302,3 +1302,11 @@
 * [本日の一部報道について | 楽天グループ株式会社](https://corp.rakuten.co.jp/news/press/2026/1207_01.html)
 * [富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/)
 * [フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように](https://forest.watch.impress.co.jp/docs/news/insiderpre/2162381.html)
+
+## 取得日時: 12月9日 4時26分
+
+* [皆どうやってはてなブックマークに来たか覚えてる？](https://anond.hatelabo.jp/20261208122651)
+* [はてなとKADOKAWAが共同開発する次世代小説エディタ「RIKU」、誰でも無料で始められるオープンβテストを開始 - プレスリリース - 株式会社はてな](https://hatena.co.jp/press/release/entry/2026/12/08/120000)
+* [徳丸本第3版発刊のお知らせ - Qiita](https://qiita.com/ockeghem/items/4299d694903a32296018)
+* [GitHub Pages で性的な Web サイトを公開する手順まとめ](https://newnet.jp/blog/github-pages-adult-site/)
+* [e2eでテストを書くと何が楽になる？UIを変えてPlaywright・Maestroと比べてみた](https://zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro)
