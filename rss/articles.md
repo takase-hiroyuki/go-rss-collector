@@ -1310,3 +1310,11 @@
 * [徳丸本第3版発刊のお知らせ - Qiita](https://qiita.com/ockeghem/items/4299d694903a32296018)
 * [GitHub Pages で性的な Web サイトを公開する手順まとめ](https://newnet.jp/blog/github-pages-adult-site/)
 * [e2eでテストを書くと何が楽になる？UIを変えてPlaywright・Maestroと比べてみた](https://zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro)
+
+## 取得日時: 12月10日 7時15分
+
+* [MuseとLinearで人生の進捗を管理する｜三雲岳斗](https://note.com/nimbus_iii/n/nfb7f426b07f9)
+* [ソフトウェア幼年期の終り - keroxpのScrapbox](https://scrapbox.io/keroxp/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B9%BC%E5%B9%B4%E6%9C%9F%E3%81%AE%E7%B5%82%E3%82%8A)
+* [個人のタスク管理こそ『Linear』。エンジニアがたどり着いた「1週間区切り」の運用フロー｜bingo+ | 仕事と暮らしを整える](https://note.com/bingo10/n/n6ae59c33be8b)
+* [2.5ちゃんねる - Muse専用匿名掲示板](https://25ch.jp/)
+* [スマホ用ガラスコーティング剤の「防キズ」表示に根拠なし、消費者庁がソフトバンク子会社に課徴金1億6166万円 | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/09/5941.html)
