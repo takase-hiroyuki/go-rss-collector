@@ -1318,3 +1318,11 @@
 * [個人のタスク管理こそ『Linear』。エンジニアがたどり着いた「1週間区切り」の運用フロー｜bingo+ | 仕事と暮らしを整える](https://note.com/bingo10/n/n6ae59c33be8b)
 * [2.5ちゃんねる - Muse専用匿名掲示板](https://25ch.jp/)
 * [スマホ用ガラスコーティング剤の「防キズ」表示に根拠なし、消費者庁がソフトバンク子会社に課徴金1億6166万円 | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/09/5941.html)
+
+## 取得日時: 12月11日 8時56分
+
+* [Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る](https://www.itmedia.co.jp/news/article/2612/10/2000003927/)
+* [AIを使って人の仕事を奪った話と、私の生存戦略](https://speakerdeck.com/harunatsujita/railstokyo-7-keynote)
+* [読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」](https://pc.watch.impress.co.jp/docs/news/2163601.html)
+* [全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について | 2026年 | 一般社団法人 全国銀行協会](https://www.zenginkyo.or.jp/news/2026/n121001/)
+* [【速報】マイクロソフト製品に深刻な脆弱性](https://www.47news.jp/15360739.html)
