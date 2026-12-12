@@ -1334,3 +1334,11 @@
 * [地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている](https://zenn.dev/karamage/articles/b43b54961559ea)
 * [「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】](https://forest.watch.impress.co.jp/docs/review/2163895.html)
 * [「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知](https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000)
+
+## 取得日時: 12月13日 7時59分
+
+* [電気工事士に逃げたエンジニアの末路](https://anond.hatelabo.jp/20261212230235)
+* [セコムトラストシステムズの電子証明書発行に不備、約14万3,000件が失効対象に 国立情報学研究所（NII）が緊急再発行を要請、大学・病院・企業のシステム停止に警戒|セキュリティニュースのセキュリティ対策Lab](https://rocket-boys.co.jp/security-measures-lab/secom-nii-upki-certificate-serial-number-ation-20261212/)
+* [当社サイトへの不正アクセスによるお客様情報流出のお詫びとお知らせ（最終報）｜ソースネクスト](https://www.sourcenext.com/support/i/2026/1211_info/)
+* [Portable Markdown (PMD) – Markdown with a fixed page layout](https://portablemarkdown.com/)
+* [Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた](https://zenn.dev/t_kitamura/articles/d4c770661c2dc0)
