@@ -1326,3 +1326,11 @@
 * [読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」](https://pc.watch.impress.co.jp/docs/news/2163601.html)
 * [全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について | 2026年 | 一般社団法人 全国銀行協会](https://www.zenginkyo.or.jp/news/2026/n121001/)
 * [【速報】マイクロソフト製品に深刻な脆弱性](https://www.47news.jp/15360739.html)
+
+## 取得日時: 12月12日 9時21分
+
+* [マイクロソフト製品に重大な脆弱性　各地で悪用確認、日本に攻撃も：朝日新聞](https://www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html)
+* [【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY](https://note.com/hiromu0228/n/n5a8035a86245)
+* [地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている](https://zenn.dev/karamage/articles/b43b54961559ea)
+* [「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】](https://forest.watch.impress.co.jp/docs/review/2163895.html)
+* [「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知](https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000)
