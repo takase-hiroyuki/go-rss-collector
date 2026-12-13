@@ -1342,3 +1342,11 @@
 * [当社サイトへの不正アクセスによるお客様情報流出のお詫びとお知らせ（最終報）｜ソースネクスト](https://www.sourcenext.com/support/i/2026/1211_info/)
 * [Portable Markdown (PMD) – Markdown with a fixed page layout](https://portablemarkdown.com/)
 * [Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた](https://zenn.dev/t_kitamura/articles/d4c770661c2dc0)
+
+## 取得日時: 12月14日 7時44分
+
+* [なんか、『ついに出たか…』という感じのパッケージ「コスト安いからね…」「ずっと疑問なんだけどなんで食品会社はAI食品画像の嫌悪感に気づけないの」](https://togetter.com/li/2782845)
+* [【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS](https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html)
+* [RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ](https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/)
+* [情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた](https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws)
+* [リグレッションテストほぼ自動化したやで (^_^)v](https://zenn.dev/kauche/articles/8bf74bb1e73085)
