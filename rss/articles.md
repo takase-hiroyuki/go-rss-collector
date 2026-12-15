@@ -1350,3 +1350,11 @@
 * [RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ](https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/)
 * [情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた](https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws)
 * [リグレッションテストほぼ自動化したやで (^_^)v](https://zenn.dev/kauche/articles/8bf74bb1e73085)
+
+## 取得日時: 12月15日 12時25分
+
+* [PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱 - Qiita](https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8)
+* [Paco: コピペがもっと楽になるMacのクリップボード管理アプリ](https://paco.tools/ja)
+* [国際サイバー攻撃集団「AKIRA」壊滅へ　日欧警察タッグ、作戦名は「ディストピア」](https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/)
+* [Orca使ってないやつおるか？](https://zenn.dev/kra8/articles/777dd3cd435e89)
+* [OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に](https://www.itmedia.co.jp/news/article/2612/15/2000004025/)
