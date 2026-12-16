@@ -1366,3 +1366,11 @@
 * [リクルートのプロダクト開発を支える​ Agentic AI基盤​](https://speakerdeck.com/recruitengineers/advancing-ai-japan-2026_seki)
 * [Pull request artifacts are now in public preview](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)
 * [Go Contributions in the LLM Era - The Go Programming Language](https://go.dev/blog/llm-era)
+
+## 取得日時: 12月17日 2時52分
+
+* [コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type](https://type.jp/et/feature/32323/)
+* [自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場](https://japan.cnet.com/article/35256459/)
+* [今すぐLeanを使ってください - Qiita](https://qiita.com/grandchildrice/items/d68fe6425f285f78b738)
+* [プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？](https://www.itmedia.co.jp/news/article/2612/16/2000004051/)
+* [2026年12月現在の Muse の活用状況 - Qiita](https://qiita.com/legokichi/items/75bfff15b3b8e565f17a)
