@@ -1358,3 +1358,11 @@
 * [国際サイバー攻撃集団「AKIRA」壊滅へ　日欧警察タッグ、作戦名は「ディストピア」](https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/)
 * [Orca使ってないやつおるか？](https://zenn.dev/kra8/articles/777dd3cd435e89)
 * [OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に](https://www.itmedia.co.jp/news/article/2612/15/2000004025/)
+
+## 取得日時: 12月16日 11時53分
+
+* [確信した。「日本人はAIに対する考え方を間違えている」 - Qiita](https://qiita.com/stella44/items/e477bcd2042477273b66)
+* [今すぐ Lean を使うのをやめてください - cannorin.net](https://www.cannorin.net/blog/2026-12-16-lean)
+* [リクルートのプロダクト開発を支える​ Agentic AI基盤​](https://speakerdeck.com/recruitengineers/advancing-ai-japan-2026_seki)
+* [Pull request artifacts are now in public preview](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)
+* [Go Contributions in the LLM Era - The Go Programming Language](https://go.dev/blog/llm-era)
