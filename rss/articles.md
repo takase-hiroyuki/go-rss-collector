@@ -1390,3 +1390,11 @@
 * [AI駆動開発実践ガイドブック](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf)
 * [外付けSSDを最大60.1%値下げ、バッファローが価格改定](https://pc.watch.impress.co.jp/docs/news/2165608.html)
 * [盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース](https://news.web.nhk/newsweb/na/nd-20261217de93195)
+
+## 取得日時: 12月18日 7時43分
+
+* [Rex というターミナルが最高だった](https://tellme.tokyo/post/2026/12/16/rex/)
+* [使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場](https://gigazine.net/news/20261217-hermes-agent-mobile-app/)
+* [ヘビメタバンド、死亡率高いパートは「ボーカル」　ギターの1.25倍 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOSG163XL0W6A211C2000000/)
+* [デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/17/6049.html)
+* [Rethinking Claude Code best practices / claude.dev Blog](https://claude.dev/blog/rethinking-claude-code-best-practices/)
