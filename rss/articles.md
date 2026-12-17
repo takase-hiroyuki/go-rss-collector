@@ -1382,3 +1382,11 @@
 * [GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開](https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html)
 * [子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒](https://togetter.com/li/2784857)
 * [Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog](https://blog.flatt.tech/entry/redis_cicd_attacked)
+
+## 取得日時: 12月17日 23時6分
+
+* [AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁](https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79)
+* [Gmailで外部のメールアドレスを差出人とする機能の終了が撤回](https://k-tai.watch.impress.co.jp/docs/news/2165702.html)
+* [AI駆動開発実践ガイドブック](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf)
+* [外付けSSDを最大60.1%値下げ、バッファローが価格改定](https://pc.watch.impress.co.jp/docs/news/2165608.html)
+* [盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース](https://news.web.nhk/newsweb/na/nd-20261217de93195)
