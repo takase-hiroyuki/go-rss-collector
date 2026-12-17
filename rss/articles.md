@@ -1374,3 +1374,11 @@
 * [今すぐLeanを使ってください - Qiita](https://qiita.com/grandchildrice/items/d68fe6425f285f78b738)
 * [プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？](https://www.itmedia.co.jp/news/article/2612/16/2000004051/)
 * [2026年12月現在の Muse の活用状況 - Qiita](https://qiita.com/legokichi/items/75bfff15b3b8e565f17a)
+
+## 取得日時: 12月17日 9時50分
+
+* [グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に](https://ascii.jp/elem/000/004/455/4455142/)
+* [ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog](https://engineers.ntt.com/entry/202612-chisaka/entry)
+* [GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開](https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html)
+* [子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒](https://togetter.com/li/2784857)
+* [Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog](https://blog.flatt.tech/entry/redis_cicd_attacked)
