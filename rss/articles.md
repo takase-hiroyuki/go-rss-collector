@@ -1406,3 +1406,11 @@
 * [JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中](https://internet.watch.impress.co.jp/docs/news/2166125.html)
 * [年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる](https://www.itmedia.co.jp/news/article/2612/18/2000004180/)
 * [1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を](https://ascii.jp/elem/000/004/462/4462158/)
+
+## 取得日時: 12月19日 7時40分
+
+* [広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった](https://anond.hatelabo.jp/20261205023035)
+* [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+* [GitHub - anthropics/rattle](https://github.com/anthropics/rattle)
+* [置き配後の盗難、原則として宅配業者の補償対象外　国交省が指針](https://japan.cnet.com/article/35256619/)
+* [2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構](https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html)
