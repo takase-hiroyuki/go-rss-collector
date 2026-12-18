@@ -1398,3 +1398,11 @@
 * [ヘビメタバンド、死亡率高いパートは「ボーカル」　ギターの1.25倍 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOSG163XL0W6A211C2000000/)
 * [デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/17/6049.html)
 * [Rethinking Claude Code best practices / claude.dev Blog](https://claude.dev/blog/rethinking-claude-code-best-practices/)
+
+## 取得日時: 12月18日 22時44分
+
+* [2026年のローカルLLMまとめ - きしだのHatena](https://nowokay.hatenablog.com/entry/2026/12/18/030822)
+* [「Yahoo! JAPAN ID」新規登録時に「LINEアカウント連携」が必要に](https://www.itmedia.co.jp/news/article/2612/18/2000004184/)
+* [JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中](https://internet.watch.impress.co.jp/docs/news/2166125.html)
+* [年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる](https://www.itmedia.co.jp/news/article/2612/18/2000004180/)
+* [1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を](https://ascii.jp/elem/000/004/462/4462158/)
