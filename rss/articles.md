@@ -1422,3 +1422,11 @@
 * [【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ](https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/)
 * [「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate](https://gadget.phileweb.com/post-140022/)
 * [折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策](https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html)
+
+## 取得日時: 12月20日 6時58分
+
+* [Webアプリにすぐ組み込める小さな音声合成モデルを作りました！](https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/)
+* [1.PostgreSQLでデータレイク！？2026年現在の状況を確認する](https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap)
+* [AIコスト増大に悩む企業　月90万円、利用制限も（共同通信） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98)
+* [Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog](https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/)
+* [エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z](https://note.com/shi3zblog/n/nc89b903e0829)
