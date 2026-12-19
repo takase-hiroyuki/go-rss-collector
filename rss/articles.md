@@ -1414,3 +1414,11 @@
 * [GitHub - anthropics/rattle](https://github.com/anthropics/rattle)
 * [置き配後の盗難、原則として宅配業者の補償対象外　国交省が指針](https://japan.cnet.com/article/35256619/)
 * [2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構](https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html)
+
+## 取得日時: 12月19日 22時3分
+
+* [「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞](https://exawizards.com/column/ai-trend/news-12-19-2026/)
+* [なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO](https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/)
+* [【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ](https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/)
+* [「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate](https://gadget.phileweb.com/post-140022/)
+* [折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策](https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html)
