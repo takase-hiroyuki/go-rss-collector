@@ -1430,3 +1430,11 @@
 * [AIコスト増大に悩む企業　月90万円、利用制限も（共同通信） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98)
 * [Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog](https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/)
 * [エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z](https://note.com/shi3zblog/n/nc89b903e0829)
+
+## 取得日時: 12月20日 22時9分
+
+* [「いかにもAI漫画」から脱却する。ChatGPT（Codex）と会話するだけで漫画がまるごと作れる制作キットと完全ガイド｜てけてけ](https://note.com/fresh_kiwi2408/n/nb4332c4e27f4)
+* [知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena](https://nowokay.hatenablog.com/entry/2026/12/20/003534)
+* [日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama](https://note.com/hyama5/n/n59d13682c031)
+* [三井住友銀行、iPhone版アプリの更新呼びかけ　前日に数百万円の不正出金報道](https://japan.cnet.com/article/35256666/)
+* [Authorization: Bearer を書くのをやめて、DPoPを使おう](https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer)
