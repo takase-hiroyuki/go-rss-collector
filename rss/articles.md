@@ -1438,3 +1438,11 @@
 * [日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama](https://note.com/hyama5/n/n59d13682c031)
 * [三井住友銀行、iPhone版アプリの更新呼びかけ　前日に数百万円の不正出金報道](https://japan.cnet.com/article/35256666/)
 * [Authorization: Bearer を書くのをやめて、DPoPを使おう](https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer)
+
+## 取得日時: 12月21日 7時13分
+
+* [2026 年に読んでよかった本](https://azukiazusa.dev/blog/books-i-liked-in-2026)
+* [仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）](https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison)
+* [出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ](https://togetter.com/li/2786760)
+* [Semantic Versioning is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
+* [Anthropic が発表した新言語 Rattle が気になったので覗いてみた](https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061)
