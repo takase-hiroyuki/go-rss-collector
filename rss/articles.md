@@ -1446,3 +1446,11 @@
 * [出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ](https://togetter.com/li/2786760)
 * [Semantic Versioning is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
 * [Anthropic が発表した新言語 Rattle が気になったので覗いてみた](https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061)
+
+## 取得日時: 12月22日 1時45分
+
+* [なぜ宇宙に知的生命体がいないのか、ついにわかった。犯人はAIだ。](https://anond.hatelabo.jp/20261009092827)
+* [Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化／全129の調整項目を独立したPowerShellスクリプトに再構成](https://forest.watch.impress.co.jp/docs/news/2166414.html)
+* [仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog](https://developers.cyberagent.co.jp/blog/archives/68521/)
+* [ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39](https://note.com/howdy39/n/n03edc0e3f608)
+* [三井住友信託銀、最大３７７万人分情報漏えいの疑い…うち８５０件はキャッシュカード暗証番号含む](https://www.yomiuri.co.jp/economy/20261221-GYT1T00283/)
