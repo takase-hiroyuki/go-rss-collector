@@ -1454,3 +1454,11 @@
 * [仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog](https://developers.cyberagent.co.jp/blog/archives/68521/)
 * [ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39](https://note.com/howdy39/n/n03edc0e3f608)
 * [三井住友信託銀、最大３７７万人分情報漏えいの疑い…うち８５０件はキャッシュカード暗証番号含む](https://www.yomiuri.co.jp/economy/20261221-GYT1T00283/)
+
+## 取得日時: 12月22日 10時16分
+
+* [JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載](https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html)
+* [「Snipping Tool」に文字入れ機能が追加、共有もより手軽に／Experimental/Beta/Release Previewチャネルでテスト展開中](https://forest.watch.impress.co.jp/docs/news/2166361.html)
+* [アップル、「iOS 27.3.1」配信開始　iPhoneで不正プログラムが実行される脆弱性修正](https://japan.cnet.com/article/35256748/)
+* [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+* [「IQが30違うと会話が成り立たない」は本当か](https://blog.tinect.jp/?p=91686)
