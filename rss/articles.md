@@ -1462,3 +1462,11 @@
 * [アップル、「iOS 27.3.1」配信開始　iPhoneで不正プログラムが実行される脆弱性修正](https://japan.cnet.com/article/35256748/)
 * [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 * [「IQが30違うと会話が成り立たない」は本当か](https://blog.tinect.jp/?p=91686)
+
+## 取得日時: 12月22日 23時53分
+
+* [広告を見ただけでiPhoneが感染。三菱UFJ銀行、口座から不正送金の可能性を注意喚起 - すまほん!!](https://smhn.info/202612-mufg-bank-iphone-ad-display-malware-warning)
+* [2 年後自分の仕事はもうないかもしれない - kawasin73のブログ](https://kawasin73.hatenablog.com/entry/2026/12/22/073327)
+* [「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい | NHKニュース](https://news.web.nhk/newsweb/na/nd-20261222de95967)
+* [「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報） - はてなの告知](https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000)
+* [経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表　](https://internet.watch.impress.co.jp/docs/news/2166911.html)
