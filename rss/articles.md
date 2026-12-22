@@ -1470,3 +1470,11 @@
 * [「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい | NHKニュース](https://news.web.nhk/newsweb/na/nd-20261222de95967)
 * [「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報） - はてなの告知](https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000)
 * [経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表　](https://internet.watch.impress.co.jp/docs/news/2166911.html)
+
+## 取得日時: 12月23日 8時45分
+
+* [情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構](https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html)
+* [デザイン・クリエイティブの本質を問われる時代へ。 広告制作・デザイン会社のための 生成AI活用ガイドライン完成 - 公益社団法人 日本広告制作協会(OAC)](https://www.oac.or.jp/news/6116/)
+* [Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた | DevelopersIO](https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/)
+* [iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/22/182340)
+* [My old phone is now the most versatile accessory on my PC desk](https://www.makeuseof.com/old-phone-most-versatile-accessory-desk/)
