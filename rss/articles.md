@@ -1486,3 +1486,11 @@
 * [さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI](https://note.com/ikora/n/n690011fc49a1)
 * [急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略](https://pc.watch.impress.co.jp/docs/news/2167342.html)
 * [インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ](https://blogs.networld.co.jp/entry/2026/12/22/162514)
+
+## 取得日時: 12月24日 8時41分
+
+* [Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG](https://tech-blog.optim.co.jp/entry/2026/12/23/100000)
+* [セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog](https://engineers.ntt-west.co.jp/entry/2026/12/23/093000)
+* [生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて](https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html)
+* [人型ロボット400台が24時間ひたすら皿洗いする施設　米企業が公開--その目的とは](https://japan.cnet.com/article/35256868/)
+* [18階建て木造ビル「日本橋&forest」、外も中も木質感にあふれていた](https://www.watch.impress.co.jp/docs/news/2167367.html)
