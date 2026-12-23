@@ -1478,3 +1478,11 @@
 * [Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた | DevelopersIO](https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/)
 * [iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/22/182340)
 * [My old phone is now the most versatile accessory on my PC desk](https://www.makeuseof.com/old-phone-most-versatile-accessory-desk/)
+
+## 取得日時: 12月23日 23時44分
+
+* [AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報](https://news.ltn.com.tw/news/world/breakingnews/5680503)
+* [GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!](https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset)
+* [さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI](https://note.com/ikora/n/n690011fc49a1)
+* [急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略](https://pc.watch.impress.co.jp/docs/news/2167342.html)
+* [インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ](https://blogs.networld.co.jp/entry/2026/12/22/162514)
