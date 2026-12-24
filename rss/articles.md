@@ -1494,3 +1494,11 @@
 * [生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて](https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html)
 * [人型ロボット400台が24時間ひたすら皿洗いする施設　米企業が公開--その目的とは](https://japan.cnet.com/article/35256868/)
 * [18階建て木造ビル「日本橋&forest」、外も中も木質感にあふれていた](https://www.watch.impress.co.jp/docs/news/2167367.html)
+
+## 取得日時: 12月24日 23時45分
+
+* [iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する](https://k-tai.watch.impress.co.jp/docs/news/2167704.html)
+* [AIによってやる気をなくしてしまったエンジニアの生き残り戦略](https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/)
+* [【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com](https://www.onamae.com/news/article/11744/)
+* [「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB](https://levtech.jp/media/detail_999/)
+* [気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可](https://k-tai.watch.impress.co.jp/docs/news/2167794.html)
