@@ -1502,3 +1502,11 @@
 * [【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com](https://www.onamae.com/news/article/11744/)
 * [「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB](https://levtech.jp/media/detail_999/)
 * [気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可](https://k-tai.watch.impress.co.jp/docs/news/2167794.html)
+
+## 取得日時: 12月25日 8時24分
+
+* [2026年末、AI コーディング環境の現在地](https://zenn.dev/route06/articles/ada3490bde22a4)
+* [Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ](https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802)
+* [お知らせ 【重要】BEKKOAME/INTERNET サービス提供終了のお知らせ](https://www.bekkoame.jp/support/oshirase_20261223.html)
+* [3Dモデリングの用語と手法](https://kotokata.makery.co.jp/modeling)
+* [Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする](https://zenn.dev/mixi/articles/claude-scheduled-task-board)
