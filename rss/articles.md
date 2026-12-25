@@ -1518,3 +1518,11 @@
 * [Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆](https://note.com/mul73/n/n08ef10fec121)
 * [セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」](https://www.itmedia.co.jp/news/article/2612/25/2000004406/)
 * [株式会社ディーエイチシーの翻訳・通訳事業を、事業譲渡の形で承継いたしました - 翻訳とマニュアル、防衛技術文書製作・ホンヤク出版社](https://www.honyaku-shuppan-sha.co.jp/news/805/)
+
+## 取得日時: 12月26日 8時23分
+
+* [俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ](https://migawari-iv.hatenablog.com/entry/2026/12/25/213021)
+* [無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応](https://forest.watch.impress.co.jp/docs/news/2168153.html)
+* [客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」](https://togetter.com/li/2789654)
+* [モンスト DB の Aurora 移行奮闘記](https://zenn.dev/mixi/articles/3f3206091ff47f)
+* [6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者](https://note.com/min10green/n/nb10d9584369b)
