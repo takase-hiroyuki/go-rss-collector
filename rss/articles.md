@@ -1510,3 +1510,11 @@
 * [お知らせ 【重要】BEKKOAME/INTERNET サービス提供終了のお知らせ](https://www.bekkoame.jp/support/oshirase_20261223.html)
 * [3Dモデリングの用語と手法](https://kotokata.makery.co.jp/modeling)
 * [Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする](https://zenn.dev/mixi/articles/claude-scheduled-task-board)
+
+## 取得日時: 12月25日 23時38分
+
+* [マイナポータル不正アクセス 約30万人分 情報漏えいか | NHKニュース](https://news.web.nhk/newsweb/na/nd-20261225de97443)
+* [【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット](https://www.rakuten-wallet.co.jp/news/2026/122404/)
+* [Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆](https://note.com/mul73/n/n08ef10fec121)
+* [セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」](https://www.itmedia.co.jp/news/article/2612/25/2000004406/)
+* [株式会社ディーエイチシーの翻訳・通訳事業を、事業譲渡の形で承継いたしました - 翻訳とマニュアル、防衛技術文書製作・ホンヤク出版社](https://www.honyaku-shuppan-sha.co.jp/news/805/)
