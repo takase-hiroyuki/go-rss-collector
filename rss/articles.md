@@ -1526,3 +1526,11 @@
 * [客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」](https://togetter.com/li/2789654)
 * [モンスト DB の Aurora 移行奮闘記](https://zenn.dev/mixi/articles/3f3206091ff47f)
 * [6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者](https://note.com/min10green/n/nb10d9584369b)
+
+## 取得日時: 12月26日 23時3分
+
+* [ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）](https://forbesjapan.com/articles/detail/109990)
+* [デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった](https://zenn.dev/gixo/articles/ai-digital-design-system)
+* [Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG](https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai)
+* [AI 時代のソフトウェアエンジニアの生き方と学び方](https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2)
+* [エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara](https://note.com/universax/n/n24a54bb0d268)
