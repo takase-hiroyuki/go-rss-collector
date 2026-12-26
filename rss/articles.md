@@ -1534,3 +1534,11 @@
 * [Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG](https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai)
 * [AI 時代のソフトウェアエンジニアの生き方と学び方](https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2)
 * [エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara](https://note.com/universax/n/n24a54bb0d268)
+
+## 取得日時: 12月27日 7時40分
+
+* [さよならローカルCLI、Claude Projectsへようこそ](https://zenn.dev/karamage/articles/0ef44d8437e7b7)
+* [16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える](https://gori.me/macbookair/174212)
+* [大半の現役世代は社会に支えられていない｜八月革命](https://note.com/clean_macaw118/n/n3b44cacd76d0)
+* [私はMuseと生きていく](https://zenn.dev/k1ch/articles/muse-life-2026)
+* [「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/26/6177.html)
