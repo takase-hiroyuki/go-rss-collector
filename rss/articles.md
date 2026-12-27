@@ -1542,3 +1542,11 @@
 * [大半の現役世代は社会に支えられていない｜八月革命](https://note.com/clean_macaw118/n/n3b44cacd76d0)
 * [私はMuseと生きていく](https://zenn.dev/k1ch/articles/muse-life-2026)
 * [「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/26/6177.html)
+
+## 取得日時: 12月27日 23時21分
+
+* [僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周](https://note.com/shu_yamaguchi/n/n8af5bcd56855)
+* [「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も](https://togetter.com/li/2790548)
+* [DFDガイドライン](https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html)
+* [ping はもう setuid されていないし、raw socket も使ってない](https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264)
+* [デザイナーとエンジニアは筋トレをしなさい](https://zenn.dev/appleworld/articles/53a1b755ef810c)
