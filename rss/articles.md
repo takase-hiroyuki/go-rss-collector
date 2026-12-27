@@ -1550,3 +1550,11 @@
 * [DFDガイドライン](https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html)
 * [ping はもう setuid されていないし、raw socket も使ってない](https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264)
 * [デザイナーとエンジニアは筋トレをしなさい](https://zenn.dev/appleworld/articles/53a1b755ef810c)
+
+## 取得日時: 12月28日 7時49分
+
+* [母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っても自分が切らなければ繋がったままだから」と言われたのだが、そんなことあります？](https://togetter.com/li/2790734)
+* [約8年ぶりの新作「INFOBAR ZERO」開封レポート　「使い道は後から考えればいい」と割り切って衝動買い](https://www.itmedia.co.jp/mobile/articles/2612/27/news013.html)
+* [新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39](https://note.com/howdy39/n/n993b2da71f36)
+* [AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策](https://zenn.dev/datahashi/articles/1bbe3af5961383)
+* [ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/27/011149)
