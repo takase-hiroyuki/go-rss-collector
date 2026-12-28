@@ -1558,3 +1558,11 @@
 * [新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39](https://note.com/howdy39/n/n993b2da71f36)
 * [AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策](https://zenn.dev/datahashi/articles/1bbe3af5961383)
 * [ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/27/011149)
+
+## 取得日時: 12月29日 2時38分
+
+* [デザインシステム・ガイドライン集 2026](https://zenn.dev/15/articles/1899635124a266)
+* [これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博](https://note.com/takahiroanno/n/n3e38ba985fbb)
+* [みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita](https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer)
+* [2026年「はてなブックマーク年間ランキング」トップ100 - はてなニュース](https://hatenanews.com/articles/hatenabookmark2026)
+* [年末年始にAIの勉強はいかが？　無料の資料・教材まとめ【2026年版】](https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/)
