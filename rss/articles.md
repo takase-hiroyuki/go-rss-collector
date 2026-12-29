@@ -1574,3 +1574,11 @@
 * [デジタル庁、個人情報約6.1万件が漏えいか　マイナポータルとは別件](https://japan.cnet.com/article/35257116/)
 * [自作 IME に切り替えた](https://voluntas.ghost.io/jisaku-ime/)
 * [脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog](https://product.st.inc/entry/aka-vulnerability-ai-agent)
+
+## 取得日時: 12月30日 0時42分
+
+* [自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ](https://nyaruru.hatenablog.com/entry/2026/12/28/181923)
+* [pstackを導入するとClaude Codeのワークフローはどう変わるのか](https://blog.lai.so/pstack/)
+* [mise がすごい進化していた](https://tellme.tokyo/post/2026/12/28/mise-evolution/)
+* [みんなの買ってよかったもの 2026](https://minnano-best-buy-2026.yusuke.run/)
+* [「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)
