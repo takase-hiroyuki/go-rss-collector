@@ -1566,3 +1566,11 @@
 * [みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita](https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer)
 * [2026年「はてなブックマーク年間ランキング」トップ100 - はてなニュース](https://hatenanews.com/articles/hatenabookmark2026)
 * [年末年始にAIの勉強はいかが？　無料の資料・教材まとめ【2026年版】](https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/)
+
+## 取得日時: 12月29日 11時17分
+
+* [中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファイルで動作 - FabScene（ファブシーン）](https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/)
+* [プロの味！簡単にして激ウマな豚汁の秘密 by こじまぽん助【分子調理学研究家】](https://cookpad.com/jp/recipes/19944624?ref=cookpad_news&utm_campaign=cookpad_news_63091&utm_medium=article&utm_source=cookpad_news)
+* [デジタル庁、個人情報約6.1万件が漏えいか　マイナポータルとは別件](https://japan.cnet.com/article/35257116/)
+* [自作 IME に切り替えた](https://voluntas.ghost.io/jisaku-ime/)
+* [脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog](https://product.st.inc/entry/aka-vulnerability-ai-agent)
