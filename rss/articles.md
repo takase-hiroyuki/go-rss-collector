@@ -1582,3 +1582,11 @@
 * [mise がすごい進化していた](https://tellme.tokyo/post/2026/12/28/mise-evolution/)
 * [みんなの買ってよかったもの 2026](https://minnano-best-buy-2026.yusuke.run/)
 * [「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)
+
+## 取得日時: 12月30日 9時20分
+
+* [Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/)
+* [グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4)
+* [小学館 不正アクセスで約228万人分の個人情報漏えいか | NHKニュース](https://news.web.nhk/newsweb/na/nd-20261229de99318)
+* [24時間止まらないハーネスの始まりは2行の手順書｜おーたに](https://note.com/lirispp/n/n3459cb7298d4)
+* [NTT系、クラウドに不正アクセス　731契約分の顧客情報流出か - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/)
