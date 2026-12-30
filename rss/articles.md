@@ -1590,3 +1590,11 @@
 * [小学館 不正アクセスで約228万人分の個人情報漏えいか | NHKニュース](https://news.web.nhk/newsweb/na/nd-20261229de99318)
 * [24時間止まらないハーネスの始まりは2行の手順書｜おーたに](https://note.com/lirispp/n/n3459cb7298d4)
 * [NTT系、クラウドに不正アクセス　731契約分の顧客情報流出か - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/)
+
+## 取得日時: 12月30日 23時57分
+
+* [私の AGENTS.md を紹介します - Qiita](https://qiita.com/magicant/items/bff8b34fe1d9093b020e)
+* [海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか](https://www.itmedia.co.jp/news/article/2612/30/2000004475/)
+* [2026 年の Web を振り返る | blog.jxck.io](https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html)
+* [Mac を買い替えたときのメモ 2026 - 大西ブログ](https://onishi.hatenablog.com/entry/2026/12/30/075137)
+* [2026年 AIハーネスの学びをまとめてみた](https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc)
