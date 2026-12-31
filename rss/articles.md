@@ -1606,3 +1606,11 @@
 * [GitHub - gitkb/meta: Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.](https://github.com/gitkb/meta)
 * [学習済み XGBoost の決定木構造を直接編集：Spaceship Titanic での実験 - u++の備忘録](https://upura.hatenablog.com/entry/2026/12/30/114242)
 * [AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ](https://blog.serverworks.co.jp/ops-agent-insident-investigation)
+
+## 取得日時: 1月1日 0時11分
+
+* [はてなスターランキング2026 - ゆとりずむ](https://www.yutorism.jp/entry/HatenaStarRanking2026)
+* [2026年 俺が愛した本たち 非技術書編 - じゃあ、おうちで学べる](https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145)
+* [Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策](https://studiomasakaki.com/articles/13180167/)
+* [Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita](https://qiita.com/_nambu_/items/eeb2adb746e14eff8271)
+* [プログラマ廃業へのカウントダウン](https://anond.hatelabo.jp/20261230233652)
