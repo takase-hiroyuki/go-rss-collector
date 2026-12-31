@@ -1598,3 +1598,11 @@
 * [2026 年の Web を振り返る | blog.jxck.io](https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html)
 * [Mac を買い替えたときのメモ 2026 - 大西ブログ](https://onishi.hatenablog.com/entry/2026/12/30/075137)
 * [2026年 AIハーネスの学びをまとめてみた](https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc)
+
+## 取得日時: 12月31日 9時24分
+
+* [開発をAIに任せるための「コードレビュー」の再設計と変遷 | CyberAgent Developers Blog](https://developers.cyberagent.co.jp/blog/archives/68357/)
+* [AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた](https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay)
+* [GitHub - gitkb/meta: Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.](https://github.com/gitkb/meta)
+* [学習済み XGBoost の決定木構造を直接編集：Spaceship Titanic での実験 - u++の備忘録](https://upura.hatenablog.com/entry/2026/12/30/114242)
+* [AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ](https://blog.serverworks.co.jp/ops-agent-insident-investigation)
