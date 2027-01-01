@@ -1614,3 +1614,11 @@
 * [Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策](https://studiomasakaki.com/articles/13180167/)
 * [Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita](https://qiita.com/_nambu_/items/eeb2adb746e14eff8271)
 * [プログラマ廃業へのカウントダウン](https://anond.hatelabo.jp/20261230233652)
+
+## 取得日時: 1月1日 9時13分
+
+* [GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト](https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/)
+* [2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先](https://note.com/teba_eleven/n/n33d4e23ac125)
+* [Claudeやめた - まいの雑記帳](https://mq1.dev/entry/P3T88MOdMBMY)
+* [もっとも効果的な、AI臭のする文章の脱臭スキル](https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107)
+* [GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation](https://github.com/OWASP/CVE-Lite-CLI)
