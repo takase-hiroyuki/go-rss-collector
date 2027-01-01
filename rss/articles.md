@@ -1622,3 +1622,11 @@
 * [Claudeやめた - まいの雑記帳](https://mq1.dev/entry/P3T88MOdMBMY)
 * [もっとも効果的な、AI臭のする文章の脱臭スキル](https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107)
 * [GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation](https://github.com/OWASP/CVE-Lite-CLI)
+
+## 取得日時: 1月2日 0時42分
+
+* [Claude Codeと組み合わせるおすすめツール6選 | Docker](https://www.docker.com/ja-jp/blog/best-tools-claude-code/)
+* [2027年、新言語Bloodで変わるAI駆動開発](https://zenn.dev/karamage/articles/49662933e2b0ae)
+* [「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono](https://note.com/viz2k/n/naa78d24ee1a5)
+* [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜 | DevelopersIO](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/)
+* [AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei](https://note.com/goroman/n/n6716ea83390b)
