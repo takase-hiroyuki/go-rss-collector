@@ -1630,3 +1630,11 @@
 * [「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono](https://note.com/viz2k/n/naa78d24ee1a5)
 * [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜 | DevelopersIO](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/)
 * [AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei](https://note.com/goroman/n/n6716ea83390b)
+
+## 取得日時: 1月2日 9時32分
+
+* [既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた | DevelopersIO](https://dev.classmethod.jp/articles/fastapi-official-mcp-server/)
+* [2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ](https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/)
+* [「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ](https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/)
+* [たった一週間でAIだらけ50体の会社ができるまで｜shi3z](https://note.com/shi3zblog/n/n62d2d5989d0c)
+* [How we exposed customer account details on December 30](https://37signals.com/notice/2026-12-30/post-mortem)
