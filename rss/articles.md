@@ -1638,3 +1638,11 @@
 * [「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ](https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/)
 * [たった一週間でAIだらけ50体の会社ができるまで｜shi3z](https://note.com/shi3zblog/n/n62d2d5989d0c)
 * [How we exposed customer account details on December 30](https://37signals.com/notice/2026-12-30/post-mortem)
+
+## 取得日時: 1月2日 23時21分
+
+* [妻「離乳食アプリ作ったよ」ワイ「HTML1枚！？」](https://zenn.dev/naokimat/articles/a8226c5a1ddc9f)
+* [常時録音のAIレコーダーは高いので、DIYした](https://attynoda.com/posts/ai/%E5%B8%B8%E6%99%82%E9%8C%B2%E9%9F%B3%E3%81%AEai%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AF%E9%AB%98%E3%81%84%E3%81%AE%E3%81%A7diy%E3%81%97%E3%81%9F/)
+* [知性がオワコン化した2026年](https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b)
+* [2027年からエンジニアは不要に対し、一番の当事者（底辺エンジニア）が思うこと｜Maruku](https://note.com/maruku__init__/n/na81e509748ed)
+* [自分の個人データをウェブで検索して削除する方法](https://japan.zdnet.com/article/35257100/)
